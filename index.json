@@ -1,8 +1,8 @@
 {
     "pc_version":  "1.0.2",
-    "android_version":  "1.0.0",
+    "android_version":  "1.0.1",
     "pc_download_url":  "https://github.com/aziz1media/Hafiz/releases/download/v1.0.2/hafiz.exe",
-    "android_download_url":  "https://github.com/aziz1media/Hafiz/releases/latest",
+    "android_download_url":  "https://github.com/aziz1media/Hafiz/releases/download/android-v1.0.1/Hafiz-Android-v1.0.1.apk",
     "updated_at":  "2026-12-21T16:40:41Z",
     "reciters":  [
                      {
