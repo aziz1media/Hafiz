@@ -1,97 +1,32 @@
 {
-    "pc_version":  "1.0.5",
-    "android_version":  "1.0.3",
-    "pc_download_url":  "https://github.com/aziz1media/Hafiz/releases/download/v1.0.5/hafiz.exe",
-    "android_download_url":  "https://github.com/aziz1media/Hafiz/releases/download/android-v1.0.3/Hafiz-Android-v1.0.3.apk",
-    "updated_at":  "2026-12-22T18:35:23Z",
-    "reciters":  [
-                     {
-                         "name":  "bilal",
-                         "safe_name":  "bilal",
-                         "markers_file":  "markers/bilal.dat",
-                         "updated_at":  "2026-12-22T18:32:11Z",
-                         "chapters":  [
-                                          {
-                                              "chapter":  78,
-                                              "file_name":  "078.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch078.m4a",
-                                              "audio_hash":  "5696025:19546abb6de39147"
-                                          },
-                                          {
-                                              "chapter":  79,
-                                              "file_name":  "079.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch079.m4a",
-                                              "audio_hash":  "5260418:239a7abcf15d1ca5"
-                                          },
-                                          {
-                                              "chapter":  80,
-                                              "file_name":  "080.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch080.m4a",
-                                              "audio_hash":  "4528543:41adeb0b02f23732"
-                                          },
-                                          {
-                                              "chapter":  81,
-                                              "file_name":  "081.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch081.m4a",
-                                              "audio_hash":  "3430897:fc68bdf22c36c79e"
-                                          },
-                                          {
-                                              "chapter":  82,
-                                              "file_name":  "082.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch082.m4a",
-                                              "audio_hash":  "2696740:1d09779a1dac51bc"
-                                          },
-                                          {
-                                              "chapter":  83,
-                                              "file_name":  "083.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch083.m4a",
-                                              "audio_hash":  "5936006:25b277956601cc5d"
-                                          },
-                                          {
-                                              "chapter":  84,
-                                              "file_name":  "084.m4a",
-                                              "updated_at":  "2026-12-22T16:14:16Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch084.m4a",
-                                              "audio_hash":  "3279938:ce55f2cb7156e373"
-                                          },
-                                          {
-                                              "chapter":  85,
-                                              "file_name":  "085.m4a",
-                                              "updated_at":  "2026-12-22T16:14:16Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch085.m4a",
-                                              "audio_hash":  "3438782:074ef50736d56492"
-                                          },
-                                          {
-                                              "chapter":  86,
-                                              "file_name":  "086.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch086.m4a",
-                                              "audio_hash":  "1933294:4eba2e89f9dbda0e"
-                                          },
-                                          {
-                                              "chapter":  87,
-                                              "file_name":  "087.m4a",
-                                              "updated_at":  "2026-12-22T18:32:11Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch087.m4a",
-                                              "audio_hash":  "2169511:a780e861083bc177"
-                                          }
-                                      ]
-                     }
-                 ]
+  "pc_version": "1.0.5",
+  "android_version": "1.0.3",
+  "pc_download_url": "https://github.com/aziz1media/Hafiz/releases/download/v1.0.5/hafiz.exe",
+  "android_download_url": "https://github.com/aziz1media/Hafiz/releases/download/android-v1.0.3/Hafiz-Android-v1.0.3.apk",
+  "updated_at": "2026-12-22T20:34:20Z",
+  "reciters": [
+    {
+      "name": "bilal",
+      "safe_name": "bilal",
+      "markers_file": "markers/bilal.dat",
+      "updated_at": "2026-12-22T20:34:20Z",
+      "chapters": [
+        {"chapter": 78, "file_name": "078.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch078.m4a", "audio_hash": "5696025:19546abb6de39147"},
+        {"chapter": 79, "file_name": "079.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch079.m4a", "audio_hash": "5260418:239a7abcf15d1ca5"},
+        {"chapter": 80, "file_name": "080.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch080.m4a", "audio_hash": "4528543:41adeb0b02f23732"},
+        {"chapter": 81, "file_name": "081.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch081.m4a", "audio_hash": "3430897:fc68bdf22c36c79e"},
+        {"chapter": 82, "file_name": "082.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch082.m4a", "audio_hash": "2696740:1d09779a1dac51bc"},
+        {"chapter": 83, "file_name": "083.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch083.m4a", "audio_hash": "5936006:25b277956601cc5d"},
+        {"chapter": 84, "file_name": "084.m4a", "updated_at": "2026-12-22T16:14:16Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch084.m4a", "audio_hash": "3279938:ce55f2cb7156e373"},
+        {"chapter": 85, "file_name": "085.m4a", "updated_at": "2026-12-22T16:14:16Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch085.m4a", "audio_hash": "3438782:074ef50736d56492"},
+        {"chapter": 86, "file_name": "086.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch086.m4a", "audio_hash": "1933294:4eba2e89f9dbda0e"},
+        {"chapter": 87, "file_name": "087.m4a", "updated_at": "2026-12-22T18:32:11Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch087.m4a", "audio_hash": "2169511:a780e861083bc177"},
+        {"chapter": 88, "file_name": "088.m4a", "updated_at": "2026-12-22T20:34:20Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch088.m4a", "audio_hash": "2828172:e36756eded6f63ad"},
+        {"chapter": 89, "file_name": "089.m4a", "updated_at": "2026-12-22T20:34:20Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch089.m4a", "audio_hash": "4016695:ea1902884e31bcc8"},
+        {"chapter": 90, "file_name": "090.m4a", "updated_at": "2026-12-22T20:34:20Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch090.m4a", "audio_hash": "2364781:fea8fc6c13f6a470"},
+        {"chapter": 91, "file_name": "091.m4a", "updated_at": "2026-12-22T20:34:20Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch091.m4a", "audio_hash": "1640389:113bec34c7a1a64d"},
+        {"chapter": 92, "file_name": "092.m4a", "updated_at": "2026-12-22T20:34:20Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch092.m4a", "audio_hash": "2208190:9cca17dc42c1d4ec"}
+      ]
+    }
+  ]
 }
