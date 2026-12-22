@@ -1,31 +1,20 @@
 {
-    "pc_version":  "1.0.2",
-    "android_version":  "1.0.1",
-    "pc_download_url":  "https://github.com/aziz1media/Hafiz/releases/download/v1.0.2/hafiz.exe",
-    "android_download_url":  "https://github.com/aziz1media/Hafiz/releases/download/android-v1.0.1/Hafiz-Android-v1.0.1.apk",
-    "updated_at":  "2026-12-21T16:40:41Z",
-    "reciters":  [
-                     {
-                         "name":  "bilal",
-                         "safe_name":  "bilal",
-                         "markers_file":  "markers/bilal.dat",
-                         "updated_at":  "2026-12-21T16:30:06Z",
-                         "chapters":  [
-                                          {
-                                              "chapter":  78,
-                                              "file_name":  "078.m4a",
-                                              "updated_at":  "2026-12-21T16:30:06Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch078.m4a"
-                                          },
-                                          {
-                                              "chapter":  79,
-                                              "file_name":  "079.m4a",
-                                              "updated_at":  "2026-12-21T16:30:06Z",
-                                              "has_audio":  true,
-                                              "audio_url":  "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch079.m4a"
-                                          }
-                                      ]
-                     }
-                 ]
+  "pc_version": "1.0.2",
+  "android_version": "1.0.1",
+  "pc_download_url": "https://github.com/aziz1media/Hafiz/releases/download/v1.0.2/hafiz.exe",
+  "android_download_url": "https://github.com/aziz1media/Hafiz/releases/download/android-v1.0.1/Hafiz-Android-v1.0.1.apk",
+  "updated_at": "2026-12-22T14:57:31Z",
+  "reciters": [
+    {
+      "name": "bilal",
+      "safe_name": "bilal",
+      "markers_file": "markers/bilal.dat",
+      "updated_at": "2026-12-22T14:57:31Z",
+      "chapters": [
+        {"chapter": 78, "file_name": "078.m4a", "updated_at": "2026-12-21T16:30:06Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch078.m4a", "audio_hash": ""},
+        {"chapter": 79, "file_name": "079.m4a", "updated_at": "2026-12-21T16:30:06Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch079.m4a", "audio_hash": ""},
+        {"chapter": 80, "file_name": "080.m4a", "updated_at": "2026-12-22T14:57:31Z", "has_audio": true, "audio_url": "https://github.com/aziz1media/Hafiz/releases/download/audio/bilal_ch080.m4a", "audio_hash": "4528543:41adeb0b02f23732"}
+      ]
+    }
+  ]
 }
